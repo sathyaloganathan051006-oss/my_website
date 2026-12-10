@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sathya L. — Frontend Designer and B.Sc. Computer Science fresher.">
+  <title>Sathya L. | Frontend Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">S<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a>
+        <a href="#certifications">Certificates</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme"><i data-lucide="moon"></i></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR ENTRY-LEVEL OPPORTUNITIES</span>
+        <p class="intro">Hello, I'm</p>
+        <h1>Sathya <span>L.</span></h1>
+        <h2>Frontend Designer <span class="muted">· Fresher</span></h2>
+        <p class="hero-text">I create clean, responsive and user-friendly web experiences. I'm a B.Sc. Computer Science graduate-in-progress who enjoys turning ideas into simple, thoughtful interfaces.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Let's connect <i data-lucide="arrow-up-right"></i></a>
+          <a class="btn btn-outline" href="#projects">Explore my work</a>
+        </div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/sathya-l-73ba24440" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="https://github.com/sathyaloganathan051006-oss" target="_blank" rel="noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+          <a href="mailto:sathyaloganathan051006@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar" aria-label="Profile image placeholder">SL</div>
+          <span class="profile-caption">CREATIVE MIND · CODE ENTHUSIAST</span>
+        </div>
+        <div class="floating-tag tag-top"><i data-lucide="code-2"></i> HTML · CSS · JS</div>
+        <div class="floating-tag tag-bottom"><i data-lucide="sparkles"></i> Always learning</div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">GET TO KNOW ME</span><h2>A little <span>about me</span></h2><p>Curious by nature. Creative by choice. Growing every day.</p></div>
+        <div class="about-grid">
+          <div class="about-note reveal"><span class="quote-mark">“</span><p>I’m an enthusiastic B.Sc. Computer Science fresher aspiring to become a Frontend Developer. I enjoy designing responsive and accessible web pages and continuously improving my development skills.</p></div>
+          <div class="about-details reveal">
+            <h3>My career objective</h3>
+            <p>To begin my career in a learning-focused organization where I can apply my frontend fundamentals, collaborate with a team, and grow into a capable web developer.</p>
+            <div class="detail-list">
+              <div><i data-lucide="graduation-cap"></i><span><b>Education</b>B.Sc. Computer Science</span></div>
+              <div><i data-lucide="briefcase-business"></i><span><b>Experience</b>Fresher</span></div>
+              <div><i data-lucide="map-pin"></i><span><b>Interest</b>Frontend development & UI design</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal"><span class="eyebrow">WHAT I WORK WITH</span><h2>My <span>skills</span></h2><p>Core technologies and tools I’m learning and practising.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="code"></i></div><h3>HTML5</h3><p>Semantic page structure</p><span class="skill-level">Frontend</span></article>
+        <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="palette"></i></div><h3>CSS3</h3><p>Layouts, styling & responsive design</p><span class="skill-level">Frontend</span></article>
+        <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="braces"></i></div><h3>JavaScript</h3><p>DOM basics & interactivity</p><span class="skill-level">Programming</span></article>
+        <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="coffee"></i></div><h3>Java</h3><p>Fundamentals and OOP basics</p><span class="skill-level">Programming</span></article>
+        <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="database"></i></div><h3>MySQL</h3><p>Basic queries & data concepts</p><span class="skill-level">Database</span></article>
+        <article class="skill-card reveal"><div class="skill-icon"><i data-lucide="git-branch"></i></div><h3>Git & GitHub</h3><p>Version control fundamentals</p><span class="skill-level">Tools</span></article>
+      </div>
+      <p class="small-note">Edit this section to reflect only the skills you can confidently discuss in an interview.</p>
+    </section>
+
+    <section class="section section-soft" id="experience">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">MY JOURNEY</span><h2>Experience & <span>growth</span></h2><p>Starting out, building skills and preparing for my first opportunity.</p></div>
+        <div class="timeline reveal"><div class="timeline-marker"></div><div class="timeline-card"><span class="date-label">CURRENT STATUS</span><h3>Frontend Designer — Fresher</h3><p class="company">Entry-level candidate</p><p>Currently strengthening my HTML, CSS and JavaScript knowledge through guided learning and personal practice.</p><ul><li>Learning to build responsive layouts.</li><li>Practising accessible, user-friendly interface design.</li><li>Developing problem-solving and coding confidence.</li></ul></div></div>
+        <p class="small-note centered">No formal work experience yet. This section can be updated when you complete an internship or join an organization.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><span class="eyebrow">PRACTICE & CREATE</span><h2>Selected <span>projects</span></h2><p>Starter project ideas you can build and replace with your own completed work.</p></div>
+      <div class="projects-grid">
+        <article class="project-card reveal"><div class="project-art art-one"><i data-lucide="wallet"></i><span>01 / WEB APP</span></div><div class="project-body"><h3>Personal Expense Tracker</h3><p>A simple interface concept for recording income and expenses, viewing totals and tracking a balance.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">Practice project idea</span></div></article>
+        <article class="project-card reveal"><div class="project-art art-two"><i data-lucide="shopping-bag"></i><span>02 / FRONTEND</span></div><div class="project-body"><h3>E-commerce Storefront</h3><p>A responsive product browsing concept with search, category filters, product details and a shopping cart.</p><div class="tags"><span>React</span><span>JavaScript</span><span>CSS</span></div><span class="project-status">Practice project idea</span></div></article>
+        <article class="project-card reveal"><div class="project-art art-three"><i data-lucide="user-round"></i><span>03 / PORTFOLIO</span></div><div class="project-body"><h3>Personal Portfolio</h3><p>A responsive personal website to introduce your skills, learning journey, certificates and contact details.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">Portfolio template</span></div></article>
+      </div>
+      <p class="small-note">These are sample ideas, not claims of completed work. Add GitHub links after you build and publish each project.</p>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">ACADEMIC BACKGROUND</span><h2>My <span>education</span></h2></div>
+        <article class="education-card reveal"><div class="edu-icon"><i data-lucide="graduation-cap"></i></div><div><span class="date-label">2024 — 2027</span><h3>Bachelor of Science in Computer Science</h3><p>University of Madras</p><span class="edu-status">Undergraduate · Update status/year if needed</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="certifications">
+      <div class="section-heading reveal"><span class="eyebrow">CONTINUOUS LEARNING</span><h2>Certifications & <span>courses</span></h2><p>Add the exact certificate names and issuing organizations below.</p></div>
+      <div class="cert-grid">
+        <article class="cert-card reveal"><i data-lucide="award"></i><div><h3>Certification 01</h3><p>Add course / certificate name</p></div><span>01</span></article>
+        <article class="cert-card reveal"><i data-lucide="award"></i><div><h3>Certification 02</h3><p>Add course / certificate name</p></div><span>02</span></article>
+        <article class="cert-card reveal"><i data-lucide="award"></i><div><h3>Certification 03</h3><p>Add course / certificate name</p></div><span>03</span></article>
+        <article class="cert-card reveal"><i data-lucide="award"></i><div><h3>Certification 04</h3><p>Add course / certificate name</p></div><span>04</span></article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal"><span class="eyebrow">LET'S TALK</span><h2>Have an opportunity<br>or idea? <span>Say hello.</span></h2><p>I’m open to entry-level opportunities, internships and learning experiences. Feel free to reach out.</p>
+          <a class="contact-line" href="mailto:sathyaloganathan051006@gmail.com"><i data-lucide="mail"></i>sathyaloganathan051006@gmail.com</a>
+          <a class="contact-line" href="https://www.linkedin.com/in/sathya-l-73ba24440" target="_blank" rel="noreferrer"><i data-lucide="linkedin"></i>LinkedIn profile</a>
+          <a class="contact-line" href="https://github.com/sathyaloganathan051006-oss" target="_blank" rel="noreferrer"><i data-lucide="github"></i>GitHub profile</a>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <label for="senderName">Your name</label><input id="senderName" name="name" type="text" placeholder="Enter your name" required>
+          <label for="senderEmail">Your email</label><input id="senderEmail" name="email" type="email" placeholder="Enter your email" required>
+          <label for="senderMessage">Your message</label><textarea id="senderMessage" name="message" rows="5" placeholder="How can I help?" required></textarea>
+          <button class="btn btn-primary submit-btn" type="submit">Send message <i data-lucide="arrow-up-right"></i></button>
+          <p class="form-hint" id="formHint">This opens your email app with the message prepared.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">S<span>.</span></a><p>Designed & built with care by Sathya L.</p><a href="#home" class="back-top">Back to top ↑</a></div><p class="copyright">© <span id="year"></span> Sathya L. All rights reserved.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
